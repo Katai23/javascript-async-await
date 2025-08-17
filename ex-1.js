@@ -14,3 +14,6 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+getJohnProfile().then(getJohnProfile => {
+ console.log(getJohnProfile);
+});
